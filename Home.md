@@ -1,1 +1,1 @@
-#**Why Macalifa?**
+Thank you for visiting Macalifa wiki! An applause from all the Macalifa team!
