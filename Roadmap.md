@@ -14,3 +14,12 @@
 * Cache all album arts in a folder. **(50% done)**
 * **(Bug hunting!)**
 * Launch Macalifa...
+
+##Beta:
+* Live Tile
+* Lyrics/Artist Bio etc. (Last.fm maybe?)
+* Now Playing View
+* Equalizer/Effects
+* Basic SoundCloud support
+* Party Mode
+* Private Playlists
