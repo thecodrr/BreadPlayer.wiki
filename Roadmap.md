@@ -16,12 +16,14 @@
 * **(Bug hunting!)**
 * Launch Macalifa...
 
-##Beta:
+##Beta 1:
 * Better support for Windows Phone
 * Live Tile
-* Lyrics/Artist Bio etc. (Last.fm maybe?)
 * Now Playing View
 * Equalizer/Effects
-* Basic SoundCloud support
 * Party Mode
+
+##Beta 2:
+* Lyrics/Artist Bio etc. (Last.fm maybe?)
+* Basic SoundCloud support
 * Private Playlists
