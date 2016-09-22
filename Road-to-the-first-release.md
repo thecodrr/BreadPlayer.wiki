@@ -1,4 +1,4 @@
-##Alpha 1:
+##Alpha:
 * Basic player features (Play/Pause/Next/Prev etc.). **(done)**
 * Library shuffle. **(50% done)**
 * Full library support and features. **(80% done)**
@@ -11,4 +11,6 @@
 * Notification when new song starts playing.
 * Implement settings for main features.
 * Album View for Library.
+* Cache all album arts in a folder. **(50% done)**
 * **(Bug hunting!)**
+* Launch Macalifa...
