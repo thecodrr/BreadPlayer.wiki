@@ -12,7 +12,7 @@
 * Implement settings for main features.
 * Album View for Library.
 * Cache all album arts in a folder. **(50% done)**
-* Mobile-Optimized
+* Support Windows 10 Mobile
 * **(Bug hunting!)**
 * Launch Macalifa...
 
