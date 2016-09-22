@@ -12,10 +12,12 @@
 * Implement settings for main features.
 * Album View for Library.
 * Cache all album arts in a folder. **(50% done)**
+* Mobile-Optimized
 * **(Bug hunting!)**
 * Launch Macalifa...
 
 ##Beta:
+* Better support for Windows Phone
 * Live Tile
 * Lyrics/Artist Bio etc. (Last.fm maybe?)
 * Now Playing View
