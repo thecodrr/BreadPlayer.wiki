@@ -6,7 +6,7 @@
 * Save `CurrentlyPlayingSong` and info before `ApplicationExit`. **(done)**
 * Drag & Drop support. **(done)**
 * Play song directly when passes as arguments (Windows Explorer etc.). **(done)**
-* Playlist creation, import, export and adding songs to playlists. **(20% done)**
+* Playlist creation, import, export and adding songs to playlists. **(50% done)**
 * Show song's properties.
 * Notification when new song starts playing.
 * Implement settings for main features.
