@@ -1,6 +1,3 @@
-How To Build Bread Player
-===================
-
 Building Bread Player is as easy as making a cup of tea. 
 
 First you have to make sure you have `Windows 10 SDK` installed. If they are not [get it from here](https://developer.microsoft.com/en-us/windows/downloads/windows-10-sdk). After you have successfully installed `Windows 10 SDK`, install `Universal Windows App Development Tools` which usually come with `Visual Studio 2015`. Check the whole `UWP Tools List` from [here](https://github.com/10UWP/The-UWP-Tools-List).
