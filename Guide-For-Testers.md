@@ -38,3 +38,16 @@ Here is a list of things that I think are most important to test before releasin
 ### Recently Added Songs
 1. This will require you to adjust your phone/PC date a few times. First add a few songs on default date, then increase the date by 4 days and add a few more songs. Navigate to "Recently Added Songs" and see what songs are there.
 2. Currently, history of added songs is kept for upto 3 days, so that's what we are testing. (Your opinion, again, is welcome regarding this.)
+
+### Themes
+1. Change the theme a few times and see if you can find any thing that is out of place (or color).
+
+### Equalizer
+1. You know what to do.
+
+### Search
+1. This is easy to do. Notice the performance, the duplicacy, and lag of the search results returned.
+
+### Sort & Filter
+1. Test out each and every property in sort and filter and see how many times it crashes or lags.
+2. Use the jumplist (click on an alphabet or an album-name to see what I am talking about.)
