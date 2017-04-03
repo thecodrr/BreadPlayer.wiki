@@ -4,6 +4,7 @@ Here is a list of things that I think are most important to test before releasin
 **Note: This list is not ordered, so pick whatever you see fit. Test report (passed or failed) will be written with the entry alongside the number of times it was tested. One entry has to pass at least 3 tests before it is confirmed as "almost" bug-free.**
 
 **Note 2: It will appreciated if your report the bugs as separate issues.**
+
 **Note 3: Contribution to fix these issues is very much welcome.**
 
 To help you navigate:
