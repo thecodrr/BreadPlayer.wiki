@@ -10,6 +10,7 @@ So you like Bread Player and want to help in translating it into your own langua
 - DON'T EVER change the name fields, that will break the whole translation.
 - PLEASE CONFORM with the comments I have given, they are IMPORTANT!
 - PLEASE REVIEW your translation at least ONCE before you send it to me, we do not want mistakes!
+- When sending the translation, tell me which language (and region of language) it was translated INTO! It's important or it won't work.
 
 # How to send the translation?
 It would be best if you make a `fork`, a `pull request` and `contribute` through `Github`, but if you cannot then you have the *following options*:
