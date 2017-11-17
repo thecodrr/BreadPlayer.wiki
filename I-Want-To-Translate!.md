@@ -1,7 +1,7 @@
 So you like Bread Player and want to help in translating it into your own language? Read on!
 
 # Steps:
-1. Grab the Resources.resw file from [here.](https://raw.githubusercontent.com/theweavrs/BreadPlayer/master/BreadPlayer.Views.UWP/Strings/en-US/Resources.resw)
+1. Grab the Resources.resw file from [here.](https://raw.githubusercontent.com/theweavrs/BreadPlayer/master/BreadPlayer.Views.UWP/Strings/enww/Resources.resw)
 2. Open it in the `Resource Viewer` (it's in Visual Studio 😢 Don't worry, I will add an online method soon.)
 3. Start translating.
 
